@@ -9,6 +9,12 @@ The package is commercial: free on localhost, and with a licence key on other do
 
 ![The Umbraco login screen with the Microsoft Entra ID button](screenshots/01-login.png)
 
+## Demo video
+
+About a minute, without sound: click the picture to watch it.
+
+[![Watch the demo video of the Microsoft Entra ID login](video/poster.png)](video/demo.mp4)
+
 ## Set up
 
 **1. Install the package.**
