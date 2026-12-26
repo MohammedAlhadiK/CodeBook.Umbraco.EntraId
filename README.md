@@ -11,7 +11,7 @@ The package is commercial: free on localhost, and with a licence key on other do
 
 ## Demo video
 
-About a minute, without sound. For full quality, [download the MP4](https://github.com/MohammedAlhadiK/CodeBook.Umbraco.EntraId/raw/main/video/demo.mp4).
+It plays here without sound. To hear the voice that explains each step, [download the MP4](https://github.com/MohammedAlhadiK/CodeBook.Umbraco.EntraId/raw/main/video/demo.mp4) (1:24).
 
 ![Demo video of the Microsoft Entra ID login](video/demo.webp)
 
